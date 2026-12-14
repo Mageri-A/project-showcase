@@ -1,6 +1,10 @@
-# Personal Project Showcase App
+m# Personal Project Showcase App
 
 A single page React app where you can show your past projects, add new ones and search through them.
+
+## Live Demo
+
+https://project-showcase-kappa-one.vercel.app
 
 ## Features
 - Landing page listing projects
